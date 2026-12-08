@@ -1,0 +1,199 @@
+{
+  "title": "Registro presenze del laboratorio didattico",
+  "description": "Consultazione delle presenze e delle attività svolte durante le sessioni del laboratorio.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "presenze",
+      "title": "Presenze",
+      "description": "Sessioni didattiche con orari di entrata e uscita e attività registrate.",
+      "metrics": [
+        {
+          "label": "Sessioni registrate",
+          "value": "8"
+        },
+        {
+          "label": "Presenze completate",
+          "value": "6"
+        },
+        {
+          "label": "Uscite da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice sessione",
+        "Partecipante",
+        "Data",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ],
+      "rows": [
+        [
+          "LAB-065-01",
+          "Lumo",
+          "12/05/2025",
+          "09:02",
+          "10:30",
+          "Esperimenti con materiali"
+        ],
+        [
+          "LAB-065-02",
+          "Vela",
+          "12/05/2025",
+          "09:05",
+          "10:28",
+          "Osservazione delle piante"
+        ],
+        [
+          "LAB-065-03",
+          "Nubi",
+          "13/05/2025",
+          "14:00",
+          "15:25",
+          "Costruzione di modelli"
+        ],
+        [
+          "LAB-065-04",
+          "Timo",
+          "13/05/2025",
+          "14:04",
+          "15:30",
+          "Misure e confronti"
+        ],
+        [
+          "LAB-065-05",
+          "Riva",
+          "14/05/2025",
+          "09:01",
+          "10:32",
+          "Disegno tecnico"
+        ],
+        [
+          "LAB-065-06",
+          "Piuma",
+          "14/05/2025",
+          "09:07",
+          "10:29",
+          "Esperimenti con materiali"
+        ],
+        [
+          "LAB-065-07",
+          "Lumo",
+          "15/05/2025",
+          "14:03",
+          "—",
+          "Osservazione delle piante"
+        ],
+        [
+          "LAB-065-08",
+          "Vela",
+          "15/05/2025",
+          "14:06",
+          "—",
+          "Costruzione di modelli"
+        ]
+      ],
+      "form": [
+        "Codice sessione",
+        "Partecipante",
+        "Data",
+        "Entrata",
+        "Uscita",
+        "Attività svolta"
+      ]
+    },
+    {
+      "id": "attivita",
+      "title": "Attività svolte",
+      "description": "Riepilogo delle attività registrate nelle sessioni del laboratorio.",
+      "metrics": [
+        {
+          "label": "Attività registrate",
+          "value": "8"
+        },
+        {
+          "label": "Attività pratiche",
+          "value": "5"
+        },
+        {
+          "label": "Attività osservative",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice attività",
+        "Partecipante",
+        "Data",
+        "Attività svolta",
+        "Materiali utilizzati"
+      ],
+      "rows": [
+        [
+          "AT-065-01",
+          "Lumo",
+          "12/05/2025",
+          "Esperimenti con materiali",
+          "Carta, acqua e argilla"
+        ],
+        [
+          "AT-065-02",
+          "Vela",
+          "12/05/2025",
+          "Osservazione delle piante",
+          "Lenti e schede illustrate"
+        ],
+        [
+          "AT-065-03",
+          "Nubi",
+          "13/05/2025",
+          "Costruzione di modelli",
+          "Cartoncino e spago"
+        ],
+        [
+          "AT-065-04",
+          "Timo",
+          "13/05/2025",
+          "Misure e confronti",
+          "Righelli e contenitori"
+        ],
+        [
+          "AT-065-05",
+          "Riva",
+          "14/05/2025",
+          "Disegno tecnico",
+          "Matite e carta quadrettata"
+        ],
+        [
+          "AT-065-06",
+          "Piuma",
+          "14/05/2025",
+          "Esperimenti con materiali",
+          "Carta, acqua e argilla"
+        ],
+        [
+          "AT-065-07",
+          "Lumo",
+          "15/05/2025",
+          "Osservazione delle piante",
+          "Lenti e schede illustrate"
+        ],
+        [
+          "AT-065-08",
+          "Vela",
+          "15/05/2025",
+          "Costruzione di modelli",
+          "Cartoncino e spago"
+        ]
+      ],
+      "form": [
+        "Codice attività",
+        "Partecipante",
+        "Data",
+        "Attività svolta",
+        "Materiali utilizzati"
+      ]
+    }
+  ]
+}
